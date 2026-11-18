@@ -1,0 +1,4 @@
+admin/db-config.php
+.env
+*.log
+*.zip
