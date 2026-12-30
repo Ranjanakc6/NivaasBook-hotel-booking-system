@@ -13,7 +13,7 @@ services:
     container_name: nivaasbook-db
     environment:
       MYSQL_ROOT_PASSWORD: rootpassword
-      MYSQL_DATABASE: nivaasbook
+      MYSQL_DATABASE: nivaas_book
     volumes:
       - ./database-setup.sql:/docker-entrypoint-initdb.d/init.sql
     restart: unless-stopped
