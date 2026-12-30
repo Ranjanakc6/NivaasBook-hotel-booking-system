@@ -10,7 +10,7 @@ A full-stack hotel booking web application containerized with **Docker** and **D
 
 ## ⚡ Quick Start (Run with Docker)
 ```bash
-git clone https://github.com
+git clone https://github.com/Ranjanakc6/NivaasBook-hotel-booking-system.git
 cd NivaasBook-hotel-booking-system
 docker compose up -d --build
 ```
