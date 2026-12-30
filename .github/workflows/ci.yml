@@ -1,0 +1,14 @@
+name: NivaasBook Docker CI
+on:
+  push:
+    branches: [ main ]
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and Verify PHP + MySQL Stack
+        run: |
+          docker compose up -d --build
+          sleep 15
+          curl -f http://localhost:8081

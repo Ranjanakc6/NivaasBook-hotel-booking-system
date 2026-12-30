@@ -1,0 +1,19 @@
+services:
+  web:
+    build: .
+    container_name: nivaasbook-web
+    ports:
+      - "8081:80"
+    depends_on:
+      - db
+    restart: unless-stopped
+
+  db:
+    image: mysql:8.0
+    container_name: nivaasbook-db
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: nivaasbook
+    volumes:
+      - ./database-setup.sql:/docker-entrypoint-initdb.d/init.sql
+    restart: unless-stopped
